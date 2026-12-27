@@ -1,6 +1,6 @@
 # ---- School class Organiser ----
 
-#STEO 1 - CREATE A LIST OF CLASSMATES
+#STEP 1 - CREATE A LIST OF CLASSMATES
 classmates = ["Aarav", "Priya", "Rahul", "Sneha", "Dev"]
 print("Class list:", classmates)
 
